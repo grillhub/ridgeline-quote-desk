@@ -1,0 +1,17 @@
+# Our text files: LF everywhere
+* text=auto eol=lf
+
+# Supplied files: keep byte for byte
+rfqs/** -text
+answer_key/** -text
+products.csv -text
+cross_reference.csv -text
+customers.csv -text
+check_submission.py -text
+ai_logging_prompt.txt -text
+DATA_PACK_README.md -text
+
+# Binary formats
+*.pdf binary
+*.xlsx binary
+*.png binary
